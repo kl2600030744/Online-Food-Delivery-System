@@ -1,0 +1,33 @@
+
+[
+    {
+        "name": "Spice Garden",
+        "category": "South Indian",
+        "location": "Vijayawada",
+        "image": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=600"
+    },
+    {
+        "name": "Food Palace",
+        "category": "North Indian",
+        "location": "Hyderabad",
+        "image": "https://images.unsplash.com/photo-1547592180-85f173990554?w=600"
+    },
+    {
+        "name": "Pizza Corner",
+        "category": "Fast Food",
+        "location": "Coimbatore",
+        "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=600"
+    },
+    {
+        "name": "Tasty Bites",
+        "category": "Chinese",
+        "location": "Chennai",
+        "image": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=600"
+    },
+    {
+        "name": "Green Leaf",
+        "category": "Vegetarian",
+        "location": "Madurai",
+        "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=600"
+    }
+]
